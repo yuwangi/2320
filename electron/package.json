@@ -1,0 +1,12 @@
+{
+  "name": "device-discovery-tool",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "NODE_ENV=development electron ."
+  },
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}
